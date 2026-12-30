@@ -1,0 +1,66 @@
+import Eip4788BeaconRootVerify.Summary
+
+/-!
+# Axiom Audit
+
+Every theorem in `Summary.lean` must appear below and depend ONLY on
+`propext`, `Classical.choice`, and `Quot.sound`.
+-/
+
+#print axioms Eip4788BeaconRootVerify.Code.Eip4788BeaconRoot.size_CODE
+#print axioms Eip4788BeaconRootVerify.Code.Eip4788BeaconRoot.isValidJumpDest_CODE
+#print axioms Eip4788BeaconRootVerify.Summary.all_pinned_code_sizes
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_f1_set
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_f1_set_atomic
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_f2_get_returns
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_f2_get_reverts
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_f2_get_sound
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i1_write_authority
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i2_pairing
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i3_correct_answer
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i3_available
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i4_zero_never_valid
+#print axioms Eip4788BeaconRootVerify.Summary.Eip4788BeaconRoot_i5_slot_range
+#print axioms Eip4788BeaconRootVerify.Summary.System_protocol_call_stores_root
+#print axioms Eip4788BeaconRootVerify.Summary.System_user_transaction_cannot_write
+#print axioms Eip4788BeaconRootVerify.Summary.System_other_system_call_cannot_write
+#print axioms Eip4788BeaconRootVerify.Summary.System_end_to_end_storage
+#print axioms Eip4788BeaconRootVerify.Summary.System_end_to_end_correct_answer
+#print axioms Eip4788BeaconRootVerify.Summary.System_end_to_end_available
+#print axioms Eip4788BeaconRootVerify.Summary.System_non_vacuous
+#print axioms Eip4788BeaconRootVerify.Summary.read_frame_exact
+#print axioms Eip4788BeaconRootVerify.Summary.write_frame_exact
+#print axioms Eip4788BeaconRootVerify.Summary.read_message_exact
+#print axioms Eip4788BeaconRootVerify.Summary.jump_destinations
+#print axioms Eip4788BeaconRootVerify.Summary.inaccuracy_1_abi_call_reverts
+#print axioms Eip4788BeaconRootVerify.Summary.inaccuracy_1_system_accepts_any_calldata
+#print axioms Eip4788BeaconRootVerify.Summary.inaccuracy_2_expires_when_overwritten
+#print axioms Eip4788BeaconRootVerify.Summary.inaccuracy_2_old_root_still_readable
+#print axioms Eip4788BeaconRootVerify.Summary.weird_1_out_of_gas_looks_missing
+#print axioms Eip4788BeaconRootVerify.Summary.weird_1_false_missing_leaves_68
+#print axioms Eip4788BeaconRootVerify.Summary.weird_2_borrowed_code_answers
+#print axioms Eip4788BeaconRootVerify.Summary.weird_3_system_read_is_empty
+#print axioms Eip4788BeaconRootVerify.Summary.quirk_4_value_stays
+#print axioms Eip4788BeaconRootVerify.Summary.check_3_half_pair_inside_the_frame
+#print axioms Eip4788BeaconRootVerify.Summary.check_8_answer_floor
+#print axioms Eip4788BeaconRootVerify.Summary.check_8_revert_floor
+#print axioms Eip4788BeaconRootVerify.Summary.check_8_store_floor
+#print axioms Eip4788BeaconRootVerify.Summary.no_external_call
+#print axioms Eip4788BeaconRootVerify.Summary.pinned_code_is_eip_code
+#print axioms Eip4788BeaconRootVerify.Summary.witness_eip2935_call
+#print axioms Eip4788BeaconRootVerify.Summary.witness_direct_call
+#print axioms Eip4788BeaconRootVerify.Summary.witness_whole_block
+#print axioms Eip4788BeaconRootVerify.Summary.witness_nested_lookup
+#print axioms Eip4788BeaconRootVerify.Summary.block_start_stores_root
+#print axioms Eip4788BeaconRootVerify.Summary.block_end_keeps_contract
+#print axioms Eip4788BeaconRootVerify.Summary.lookup_transaction_returns_root
+#print axioms Eip4788BeaconRootVerify.Summary.root_readable_in_its_block
+#print axioms Eip4788BeaconRootVerify.Summary.withdrawals_continue_chain
+#print axioms Eip4788BeaconRootVerify.Summary.rewards_continue_chain
+#print axioms Eip4788BeaconRootVerify.Summary.next_block_continues_chain
+#print axioms Eip4788BeaconRootVerify.Summary.chain_from_history
+#print axioms Eip4788BeaconRootVerify.Summary.mid_transaction
+#print axioms Eip4788BeaconRootVerify.Summary.mid_transaction_correct_answer
+#print axioms Eip4788BeaconRootVerify.Summary.mid_transaction_available
+#print axioms Eip4788BeaconRootVerify.Summary.direct_transaction
+#print axioms Eip4788BeaconRootVerify.Summary.direct_transaction_correct_answer

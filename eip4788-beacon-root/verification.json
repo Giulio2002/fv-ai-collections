@@ -1,0 +1,21 @@
+{
+  "project": "eip4788-beacon-root",
+  "package": "Eip4788BeaconRootVerify",
+  "verdict": "VERIFIED",
+  "verified_utc": "2026-12-30T16:41:00Z",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "guarantees": 18,
+  "spec_source": "clean-room-specifier",
+  "excluded_requirements": {},
+  "contracts": [
+    {
+      "name": "eip4788-beacon-root",
+      "chain_id": 1,
+      "address": "0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02",
+      "bytes": 97,
+      "keccak256": "0xf57acd40259872606d76197ef052f3d35588dadf919ee1f0e3cb9b62d3f4b02c"
+    }
+  ]
+}

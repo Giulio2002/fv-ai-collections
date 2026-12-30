@@ -1,0 +1,48 @@
+{
+  "project_name": "eip4788-beacon-root",
+  "package_name": "Eip4788BeaconRootVerify",
+  "mode": "onchain",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "runtime_code_hash": "0xf57acd40259872606d76197ef052f3d35588dadf919ee1f0e3cb9b62d3f4b02c",
+  "runtime_code_size": 97,
+  "hex_relpath": "data/eip4788-beacon-root.runtime.hex",
+  "contracts": [
+    {
+      "id": "eip4788-beacon-root",
+      "module_name": "Eip4788BeaconRoot",
+      "address": "0x000F3df6D732807Ef1319fB7B8bB8522d0Beac02",
+      "role": "EIP-4788 ring-buffer storing parent beacon block roots indexed by `timestamp % 8191`",
+      "hex_relpath": "data/eip4788-beacon-root.runtime.hex",
+      "runtime_code_hash": "0xf57acd40259872606d76197ef052f3d35588dadf919ee1f0e3cb9b62d3f4b02c",
+      "runtime_code_size": 97
+    }
+  ],
+  "targets": [
+    "dispatch",
+    "functional_specs",
+    "security_invariants",
+    "gas_bounds"
+  ],
+  "immutable_sha256": {
+    "data/eip4788-beacon-root.runtime.hex": "60270864259b00d890b13ce000e426751e658660a63e1684312d4fae2c53d104",
+    "Eip4788BeaconRootVerify/Code/Eip4788BeaconRoot/Bytes.lean": "93dd193fc22d8bcdef89fe6d83947da19b141a409f305dfc9b56ab836e9ba8bc",
+    "Eip4788BeaconRootVerify/Code/Eip4788BeaconRoot.lean": "170d4a51d5efb7145b29c5d8b91968684f69ace359e1dd8c821a4f0f6f0b1554",
+    "Eip4788BeaconRootVerify/Test/Hash.lean": "5f2477af9fd838b7e66d5443721703d8c28e918c6a7181966bb81a71e01e6278",
+    "Eip4788BeaconRootVerify/Code/All.lean": "6df20e5d77cb9e7cd0181292f4dbb772d05dee4b5c9ae6e450fb0133003d968e",
+    "Eip4788BeaconRootVerify/Evm/Contract.lean": "1c4e80e21c9c1ea120bd0feb519d6362563efb9ca9f585c1197326edb0977e61",
+    "lakefile.lean": "24a46c006d7384442493569409328517e56ab7e8bddec1c8fe074b7f73aa3eca",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "docs/SPEC.md": "f9011b38909cd1597390304486ddaf76d000c2fa4b935be35894a5fb9c3c38c0",
+    "docs/THREAT_MODEL.md": "74aeed733df1f1809147b2aeb0153f0b60d7fca71117dab538ef4303def90467"
+  },
+  "spec_locked": true,
+  "spec_source": "clean-room-specifier",
+  "spec_sha256": {
+    "Eip4788BeaconRootVerify/Spec/Eip4788BeaconRoot.lean": "2f9d6ed2391e9f7f8bd3836bc7f50ba9dad890331f89b867e7aea9198cbae45c",
+    "Eip4788BeaconRootVerify/Spec/System.lean": "c7d6985356e3c64af7d4b84a8bd51e107ffd675d543dcd0e37c167ace36f4ba3",
+    "Eip4788BeaconRootVerify/Spec/obligations.json": "3dbc707cf28261165c97c51715bd7afd7e2eba28571792d533225c8307f27131"
+  }
+}

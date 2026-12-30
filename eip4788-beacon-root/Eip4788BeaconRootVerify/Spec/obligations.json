@@ -1,0 +1,23 @@
+{
+  "obligations": [
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.f1_set", "requirements": ["F-1"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.f1_set_atomic", "requirements": ["F-1", "I-1", "I-2"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.f2_get_returns", "requirements": ["F-2"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.f2_get_reverts", "requirements": ["F-2", "I-4"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.f2_get_sound", "requirements": ["F-2", "I-1", "I-3"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i1_write_authority", "requirements": ["I-1"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i2_pairing", "requirements": ["I-2"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i3_correct_answer", "requirements": ["I-3"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i3_available", "requirements": ["F-2", "I-3"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i4_zero_never_valid", "requirements": ["F-2", "I-4"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.Eip4788BeaconRoot.i5_slot_range", "requirements": ["I-5"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.protocol_call_stores_root", "requirements": ["F-1"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.user_transaction_cannot_write", "requirements": ["I-1"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.other_system_call_cannot_write", "requirements": ["I-1"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.end_to_end_storage", "requirements": ["I-1", "I-2"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.end_to_end_correct_answer", "requirements": ["F-2", "I-3", "I-4"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.end_to_end_available", "requirements": ["F-2", "I-3"]},
+    {"prop": "Eip4788BeaconRootVerify.Spec.System.non_vacuous", "requirements": ["F-1", "F-2"]}
+  ],
+  "excluded": {}
+}
