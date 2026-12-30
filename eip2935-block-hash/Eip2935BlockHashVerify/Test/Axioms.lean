@@ -1,0 +1,48 @@
+import Eip2935BlockHashVerify.Summary
+
+/-!
+# Axiom Audit
+-/
+
+#print axioms Eip2935BlockHashVerify.Summary.all_pinned_code_sizes
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f1_submit_effect
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f1_submit_succeeds
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f2_read_sound
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f2_accepted_returns
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f2_rejected_reverts
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_f2_read_only
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_i1_write_authority
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_i1_write_slot
+#print axioms Eip2935BlockHashVerify.Summary.Eip2935BlockHash_i4_slot_range
+#print axioms Eip2935BlockHashVerify.Summary.System_f1_protocol_call
+#print axioms Eip2935BlockHashVerify.Summary.System_f2_external_read
+#print axioms Eip2935BlockHashVerify.Summary.System_i1_transactions_cannot_write
+#print axioms Eip2935BlockHashVerify.Summary.System_i2_ring_buffer
+#print axioms Eip2935BlockHashVerify.Summary.System_i2_correct_answer
+#print axioms Eip2935BlockHashVerify.Summary.System_i2_window_available
+#print axioms Eip2935BlockHashVerify.Summary.System_i2_not_vacuous
+#print axioms Eip2935BlockHashVerify.Summary.System_i3_no_stale_answer
+#print axioms Eip2935BlockHashVerify.Summary.i3_as_written_is_false
+#print axioms Eip2935BlockHashVerify.Summary.fill_length
+#print axioms Eip2935BlockHashVerify.Summary.read_of_unsubmitted
+#print axioms Eip2935BlockHashVerify.Summary.missed_call
+#print axioms Eip2935BlockHashVerify.Summary.fresh_contract_answers
+#print axioms Eip2935BlockHashVerify.Summary.slot_holds_newest
+#print axioms Eip2935BlockHashVerify.Summary.contract_unchanged_during_transaction
+#print axioms Eip2935BlockHashVerify.Summary.calls_in_transaction_are_reads
+#print axioms Eip2935BlockHashVerify.Summary.correct_answers_in_transaction
+#print axioms Eip2935BlockHashVerify.Summary.no_system_caller
+#print axioms Eip2935BlockHashVerify.Summary.direct_call_answers
+#print axioms Eip2935BlockHashVerify.Summary.user_reads_submitted_hash
+#print axioms Eip2935BlockHashVerify.Summary.correct_answers_on_chain
+#print axioms Eip2935BlockHashVerify.Summary.block0_accepts
+#print axioms Eip2935BlockHashVerify.Summary.block0_submits
+#print axioms Eip2935BlockHashVerify.Summary.gas_read_accepted
+#print axioms Eip2935BlockHashVerify.Summary.gas_read_rejected
+#print axioms Eip2935BlockHashVerify.Summary.gas_submit
+#print axioms Eip2935BlockHashVerify.Summary.delegated_read
+#print axioms Eip2935BlockHashVerify.Summary.delegated_read_only
+#print axioms Eip2935BlockHashVerify.Summary.run_keeps_accounts
+#print axioms Eip2935BlockHashVerify.Summary.static_submit_fails
+#print axioms Eip2935BlockHashVerify.Code.Eip2935BlockHash.size_CODE
+#print axioms Eip2935BlockHashVerify.Code.Eip2935BlockHash.isValidJumpDest_CODE

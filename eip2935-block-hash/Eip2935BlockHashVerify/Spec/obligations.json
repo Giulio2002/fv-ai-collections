@@ -1,0 +1,22 @@
+{
+  "obligations": [
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f1_submit_effect", "requirements": ["F-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f1_submit_succeeds", "requirements": ["F-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f2_read_sound", "requirements": ["F-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f2_accepted_returns", "requirements": ["F-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f2_rejected_reverts", "requirements": ["F-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.f2_read_only", "requirements": ["F-2", "I-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.i1_write_authority", "requirements": ["I-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.i1_write_slot", "requirements": ["I-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.Eip2935BlockHash.i4_slot_range", "requirements": ["I-4"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.f1_protocol_call", "requirements": ["F-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.f2_external_read", "requirements": ["F-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i1_transactions_cannot_write", "requirements": ["I-1"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i2_ring_buffer", "requirements": ["I-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i2_correct_answer", "requirements": ["I-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i2_window_available", "requirements": ["I-2"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i2_not_vacuous", "requirements": ["I-2", "I-3"]},
+    {"prop": "Eip2935BlockHashVerify.Spec.System.i3_no_stale_answer", "requirements": ["I-3"]}
+  ],
+  "excluded": {}
+}

@@ -1,0 +1,48 @@
+{
+  "project_name": "eip2935-block-hash",
+  "package_name": "Eip2935BlockHashVerify",
+  "mode": "onchain",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "runtime_code_hash": "0x6e49e66782037c0555897870e29fa5e552daf4719552131a0abce779daec0a5d",
+  "runtime_code_size": 83,
+  "hex_relpath": "data/eip2935-block-hash.runtime.hex",
+  "contracts": [
+    {
+      "id": "eip2935-block-hash",
+      "module_name": "Eip2935BlockHash",
+      "address": "0x0000F90827F1C53a10cb7A02335B175320002935",
+      "role": "EIP-2935 ring-buffer storing last 8191 block hashes indexed by `blockNumber % 8191`",
+      "hex_relpath": "data/eip2935-block-hash.runtime.hex",
+      "runtime_code_hash": "0x6e49e66782037c0555897870e29fa5e552daf4719552131a0abce779daec0a5d",
+      "runtime_code_size": 83
+    }
+  ],
+  "targets": [
+    "dispatch",
+    "functional_specs",
+    "security_invariants",
+    "gas_bounds"
+  ],
+  "immutable_sha256": {
+    "data/eip2935-block-hash.runtime.hex": "142974bb25de5f7dc48119f143c66df0e28f8ec84b9d9f1a4ab3b7d5ebd95bfa",
+    "Eip2935BlockHashVerify/Code/Eip2935BlockHash/Bytes.lean": "af8bfa5cc0cab6437b8ea2ea16ec262efbf34257d3f58beab66cd5ea746a450c",
+    "Eip2935BlockHashVerify/Code/Eip2935BlockHash.lean": "62f55cfd65de1e9595bf9477b0e74d37f0aae2f314ea86d65e639de03461f0ae",
+    "Eip2935BlockHashVerify/Test/Hash.lean": "d2203c3f58fae7276f8987e02bb8b5eabb87e70eee1912c65a3b11efd6f8ac21",
+    "Eip2935BlockHashVerify/Code/All.lean": "4c1f9651e6b226aa642404299f4347cfe361d8eda819c1c8b64509f72709286f",
+    "Eip2935BlockHashVerify/Evm/Contract.lean": "dfd6e45f9ba77f15dc689772bf52df928cd91d299402e1392344aec73bc982ad",
+    "lakefile.lean": "76b4f2495c42061b0f2486377c0bdc8ec94c8d202d6ed07e56d7a998e29a987b",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "docs/SPEC.md": "ac7f629aeafe3f82d8191e67b18469a145db5e7dd7e83cc1cfd377b56656fc64",
+    "docs/THREAT_MODEL.md": "dd7e514dd626c0517d231126f388dbff2a5dae0fb560dcd2ffd4e45bffd176c2"
+  },
+  "spec_locked": true,
+  "spec_source": "clean-room-specifier",
+  "spec_sha256": {
+    "Eip2935BlockHashVerify/Spec/Eip2935BlockHash.lean": "6c6a629a9bc87d657c6590b650238a06573486abe3f8a19f15e1dd4d4b7c33e9",
+    "Eip2935BlockHashVerify/Spec/System.lean": "bd01c357be99464df05e731f48fcd91f214ed08cb366c598b8b53fdad3150c7a",
+    "Eip2935BlockHashVerify/Spec/obligations.json": "10f78471bd615c565804ce81a5611e4a378f80de6a83a1f5a2a8ee9f53a2f40b"
+  }
+}
