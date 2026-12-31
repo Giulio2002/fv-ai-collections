@@ -1,0 +1,21 @@
+{
+  "project": "weth9",
+  "package": "Weth9Verify",
+  "verdict": "VERIFIED",
+  "verified_utc": "2026-12-31T09:01:17Z",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "guarantees": 39,
+  "spec_source": "clean-room-specifier, amended three times after the lock (docs/SPEC_AMENDMENTS.md)",
+  "excluded_requirements": {},
+  "contracts": [
+    {
+      "name": "weth9",
+      "chain_id": 1,
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "bytes": 3124,
+      "keccak256": "0xd0a06b12ac47863b5c7be4185c2deaad1c61557033f56c7d4ea74429cbb25e23"
+    }
+  ]
+}

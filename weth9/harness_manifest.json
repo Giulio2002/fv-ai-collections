@@ -1,0 +1,50 @@
+{
+  "project_name": "weth9",
+  "package_name": "Weth9Verify",
+  "mode": "onchain",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "runtime_code_hash": "0xd0a06b12ac47863b5c7be4185c2deaad1c61557033f56c7d4ea74429cbb25e23",
+  "runtime_code_size": 3124,
+  "hex_relpath": "data/weth9.runtime.hex",
+  "contracts": [
+    {
+      "id": "weth9",
+      "module_name": "Weth9",
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "role": "",
+      "hex_relpath": "data/weth9.runtime.hex",
+      "runtime_code_hash": "0xd0a06b12ac47863b5c7be4185c2deaad1c61557033f56c7d4ea74429cbb25e23",
+      "runtime_code_size": 3124
+    }
+  ],
+  "targets": [
+    "dispatch",
+    "functional_specs",
+    "security_invariants",
+    "gas_bounds",
+    "external_calls",
+    "reentrancy"
+  ],
+  "immutable_sha256": {
+    "data/weth9.runtime.hex": "9c364833caa02e018eceb88164356a2b79a883d6ca6190f1a6351f2444e1ac1a",
+    "Weth9Verify/Code/Weth9/Bytes.lean": "b6f410d93c330f7029ff8cc0669085850e4b36557c391c6e9e424d9a52b0b4e3",
+    "Weth9Verify/Code/Weth9.lean": "75f6070131932b2e8f7dd86d5888021c29d45987f8d3386077e3b0548996ba81",
+    "Weth9Verify/Test/Hash.lean": "e2e4a940ee33c1267fbef5ee8e203a67b5c11f2dc89c1a838a0761b2835ceeb8",
+    "Weth9Verify/Code/All.lean": "55d07c72e3312f274fd48334525550c4a2a1279c0b3549a806edaceb5c22080a",
+    "Weth9Verify/Evm/Contract.lean": "fd7dff858023e7d954d42611d15bdc6a8b603bc5806ddcae5320fe8e741adb29",
+    "lakefile.lean": "f317841f3968ef9b174c8ebf640b48f83e4f2e2540dbbd9f86906017443a7632",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "docs/SPEC.md": "281b8386e66d66eefb66e5bf4c0e2095bb6fc36dfcdebbe81e998085bf8af214",
+    "docs/THREAT_MODEL.md": "2449072d3b104ae133ca808ac3ac43bfd635cd42c274418b01c4deb4718bd522"
+  },
+  "spec_locked": true,
+  "spec_source": "clean-room-specifier, amended three times after the lock (docs/SPEC_AMENDMENTS.md)",
+  "spec_sha256": {
+    "Weth9Verify/Spec/System.lean": "d864fa1b69dbbf802fd2e59d0c5dd3288920832a577633530dce4a28ff79357d",
+    "Weth9Verify/Spec/Weth9.lean": "bccd3b17a2cef90b17a8604c616cd80bd08688ad8a5ec96e5af57b5baf680ef5",
+    "Weth9Verify/Spec/obligations.json": "c43ad613363ce72bfce29d6a08db8aac63c20339bbebdda7c2874f4a7ddf6580"
+  }
+}
