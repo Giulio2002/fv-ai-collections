@@ -1,0 +1,68 @@
+{
+  "project_name": "aave-v3-ethereum",
+  "package_name": "AaveV3EthereumVerify",
+  "mode": "onchain",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "lean_toolchain": "leanprover/lean4:v4.37.0",
+  "runtime_code_hash": "0xe4ed59380e1b89b0d6ca96cee2809bd43b78cb51c95e1bd4a7b32716e700e5b2",
+  "runtime_code_size": 24214,
+  "hex_relpath": "data/aave_pool_eth.runtime.hex",
+  "contracts": [
+    {
+      "id": "aave_pool_eth",
+      "module_name": "AavePoolEth",
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "role": "Aave v3 Pool Proxy on Ethereum Mainnet",
+      "hex_relpath": "data/aave_pool_eth.runtime.hex",
+      "runtime_code_hash": "0x96107dc4006b4c7fecd1827cfb275ffeef31e6194cd50466f85f8eb24ccf2679",
+      "runtime_code_size": 2400
+    },
+    {
+      "id": "aave_pool_eth_impl",
+      "module_name": "AavePoolEthImpl",
+      "address": "0x4295fe69b3e978eb511e4558b4407ad871612fcb",
+      "role": "Live implementation contract behind `aave_pool_eth` (0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2) on Ethereum Mainnet",
+      "hex_relpath": "data/aave_pool_eth_impl.runtime.hex",
+      "runtime_code_hash": "0xe334f592d8ff872871487568216f48dfbe98822bbf8c9c2ec55242db3a07028e",
+      "runtime_code_size": 21814
+    }
+  ],
+  "targets": [
+    "dispatch",
+    "functional_specs",
+    "security_invariants",
+    "external_calls",
+    "reentrancy",
+    "cross_contract"
+  ],
+  "immutable_sha256": {
+    "data/aave_pool_eth.runtime.hex": "86fda4deeeef50c65d579fabbfd4c17e39a1b9b683256997df5aa72afde557e3",
+    "AaveV3EthereumVerify/Code/AavePoolEth/Bytes.lean": "3b91f596fb4e235f1d0d9fdc5557eb76d017552f85754fd8748f70f0bbd0af00",
+    "AaveV3EthereumVerify/Code/AavePoolEth.lean": "9af5dfd10f40115d603354df34aa0f76420617242b8b71879047cbcb64e8a80d",
+    "data/aave_pool_eth_impl.runtime.hex": "b06f9bec241fc7c690bcf0cb40bb5a89863bc00e64d3eed4875a43c2d3518726",
+    "AaveV3EthereumVerify/Code/AavePoolEthImpl/Bytes.lean": "f4e9b742289e8e40fe1c577adca0c0e83578d4ea3ea2044505833f0efc131999",
+    "AaveV3EthereumVerify/Code/AavePoolEthImpl.lean": "417ef30b7bd5bf3a5534117c1e5beeedae9f55d395046211021ce0b0d7b53026",
+    "AaveV3EthereumVerify/Test/Hash.lean": "c77ebc061f2756e4dbfa7dd679c1eb8f5ee87e58418c744c2f3d4311ceff9278",
+    "AaveV3EthereumVerify/Code/All.lean": "9a528b28c98c728ee496b242b177c44bf2bcc01e5edecba0f87105828489a572",
+    "AaveV3EthereumVerify/Evm/Contract.lean": "1725609f4fd9bac55e9e5b1b4e3243f3f2083b7ddf5c7ceb5ad6d9f0efdf30ab",
+    "lakefile.lean": "c94b48daf6e6ad3ca012e1b8406d58ea2946e64d4536519962170aab896a277b",
+    "lean-toolchain": "32041a819f6cae66777e74d0192fe085aca70cf6933c88130ce8a5a15166341e",
+    "docs/SPEC.md": "eb5999d8474323437c32101110fe7374a5e884b32876cea6e59dcc530c349bf2",
+    "docs/THREAT_MODEL.md": "c4c982707aaeb1b09fac07f05971b7a5cbc2a49bec13c09fe16eb4d073142600"
+  },
+  "spec_locked": true,
+  "spec_source": "clean-room-specifier, corrected before proving (docs/SPEC_AMENDMENTS.md)",
+  "spec_sha256": {
+    "AaveV3EthereumVerify/Spec/AavePoolEth.lean": "216569761d252b7b0ecf7e77809506c02b19054e7991642fb413567426e505e0",
+    "AaveV3EthereumVerify/Spec/AavePoolEthImpl.lean": "75978ff0b8144e0a1ce7b39f1b1f429a57b9a8453a5e4f6f814903c36a242dbd",
+    "AaveV3EthereumVerify/Spec/Abi.lean": "a243fa2dfc0d164edceba10ec67a6e9df54072882bed2b4a81f41e5793733468",
+    "AaveV3EthereumVerify/Spec/Layout.lean": "a2282653fb77c540ab598111df5e41d6db05b4be6300dde3cbbcad3dfb9bfc79",
+    "AaveV3EthereumVerify/Spec/PoolInterface.lean": "6868bb01655220f75798a4a04712a3834931380a4609ef98df1a7c08304ed40f",
+    "AaveV3EthereumVerify/Spec/PoolModel.lean": "334cbc17e53b831b0a8aba847fd5d8eede3f6cb3eebc17040923e0ed1301c3cb",
+    "AaveV3EthereumVerify/Spec/Run.lean": "488cc37dc03dab818d316235d9309389f5a878e9afed8953152591de403ac213",
+    "AaveV3EthereumVerify/Spec/System.lean": "f970f6c4923bdac33a9208ea179bbac7c68f9c1b8c5358122a33f61c283d14d2",
+    "AaveV3EthereumVerify/Spec/obligations.json": "2c559032fb1d70a10b554fb56cb109ea8827dfa8aba98b44cf2717257439ef1a"
+  }
+}

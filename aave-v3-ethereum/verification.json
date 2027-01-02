@@ -1,0 +1,28 @@
+{
+  "project": "aave-v3-ethereum",
+  "package": "AaveV3EthereumVerify",
+  "verdict": "VERIFIED",
+  "verified_utc": "2027-01-02T01:29:20Z",
+  "fork": "fusaka",
+  "ethlib_repo": "https://github.com/ethereum/EthLib",
+  "ethlib_rev": "ec6013cbd2731ae76c3d67ebf932cb89c24d795d",
+  "guarantees": 97,
+  "spec_source": "clean-room-specifier, corrected before proving (docs/SPEC_AMENDMENTS.md)",
+  "excluded_requirements": {},
+  "contracts": [
+    {
+      "name": "aave_pool_eth",
+      "chain_id": 1,
+      "address": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+      "bytes": 2400,
+      "keccak256": "0x96107dc4006b4c7fecd1827cfb275ffeef31e6194cd50466f85f8eb24ccf2679"
+    },
+    {
+      "name": "aave_pool_eth_impl",
+      "chain_id": 1,
+      "address": "0x4295fe69b3e978eb511e4558b4407ad871612fcb",
+      "bytes": 21814,
+      "keccak256": "0xe334f592d8ff872871487568216f48dfbe98822bbf8c9c2ec55242db3a07028e"
+    }
+  ]
+}

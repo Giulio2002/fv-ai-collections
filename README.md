@@ -4,6 +4,7 @@ Formal verifications written by AI agents and checked by Lean 4: proofs about th
 
 | Project | Guarantees proved | EVM rules | Verified |
 |---|---|---|---|
+| [`aave-v3-ethereum`](aave-v3-ethereum/) | 97 | fusaka | 2027-01-02 |
 | [`eip2935-block-hash`](eip2935-block-hash/) | 17 | fusaka | 2026-12-30 |
 | [`eip4788-beacon-root`](eip4788-beacon-root/) | 18 | fusaka | 2026-12-30 |
 | [`weth9`](weth9/) | 39 | fusaka | 2026-12-31 |
